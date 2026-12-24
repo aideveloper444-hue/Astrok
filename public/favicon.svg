@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- White backing to protect logo brand identity across all browser themes -->
+  <circle cx="50" cy="50" r="48" fill="#FFFFFF" />
+  <path d="M 50 12 L 83 78 L 67 78 L 50 44 L 33 78 L 17 78 Z" fill="#10202F" />
+  <path d="M 50 51 L 61 74 L 39 74 Z" fill="url(#logo-blue-grad)" />
+  <defs>
+    <linearGradient id="logo-blue-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0356CC" />
+      <stop offset="100%" stop-color="#4B8FFF" />
+    </linearGradient>
+  </defs>
+</svg>
